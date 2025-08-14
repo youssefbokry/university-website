@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="imgs/university.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+<!-- ----------------------------------------------------------------->
+ <section class="sub-header">
+        <nav>
+            <a href="index2.html"><img src="imgs/logo.png" alt=""></a>
+            <div class="nav-links" id="navlinks">
+                <i class="fa-solid fa-xmark" onclick="hidemeu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>>
+                </ul>
+            </div>
+            <i class="fa-solid fa-bars" onclick="showmeu()"></i>
+        </nav>
+            <h1>About Us</h1>
+    </section>
+    <!-- ------------------------ about us content--------------------------- -->
+     <section class="about-us">
+        <div class="row">
+            <div class="about-col">
+                <h1>we are the word largest university</h1>
+               <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                 Dolore amet explicabo aspernatur provident aut aliquid 
+                 aperiam labore alias est. Nam cupiditate eum nihil ipsum.
+                  Eius reprehenderit inventore, esse placeat sit cumque consequatur
+                   repellat id vitae perferendis recusandae voluptates voluptatibus
+                    harum possimus accusantium voluptate magninecessitatibus nostrum
+                     a beatae similique est? Laudantium, beatae reiciendis. Saepe, tempore.</p>
+                     <a href="" class="hero-btn red-btn">EXPLORE NOW</a>
+            </div>
+            <div class="about-col">
+                <img src="imgs/about.jpg" alt="">
+            </div>
+        </div>
+     </section>
+
+ <!-- -------------------------- Footer---------------------------------------- -->
+  <section class="footer">
+    <h4>About Us</h4>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fuga quis doloremque officiis <br>
+        nostrum nam dignissimos facere similique ullam accusantium.</p>
+        <div class="icons">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-linkedin"></i>
+        </div>
+        <p>made with <i class="fa-solid fa-heart"></i> youssef bokri</p>
+  </section>
+  <!-- ------------------------- gp back ----------------------------- -->
+   <div class="haha">
+    <a href="about.html" class="ysf">&#x27A4;</a>
+   </div>
+    <!-- -------------JavaScript for toggle Menu------------ -->
+    <script>
+       var navlinks=document.getElementById("navlinks");
+       function showmeu(){
+        navlinks.style.right='0';
+
+       }
+        function hidemeu(){
+        navlinks.style.right='-200px';
+        
+       }
+
+    </script>
+</body>
+</html>
